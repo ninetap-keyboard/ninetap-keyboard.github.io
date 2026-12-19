@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>NineTap - Политика конфиденциальности</title>
+<meta name="theme-color" content="#0b1212">
+<link rel="shortcut icon" href="/favicon.ico?v=2">
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png?v=2">
+<link rel="icon" type="image/png" sizes="48x48" href="/assets/favicon-48.png?v=2">
+<link rel="icon" type="image/png" sizes="96x96" href="/assets/favicon-96.png?v=2">
+<link rel="icon" type="image/png" sizes="192x192" href="/assets/favicon-192.png?v=2">
+<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=2">
+<link rel="manifest" href="/site.webmanifest?v=2">
+<link rel="canonical" href="https://ninetap-keyboard.github.io/privacy/">
+<style>
+:root{--page:#0b1212;--card:#152020;--chip:#213030;--fg:#f2faf9;--hint:#8ba19f;--ac:#2ec9bf;--on-ac:#00201e;--divider:rgba(242,250,249,.055)}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0;background:var(--page);color:var(--fg);font:15.5px/1.6 "Segoe UI",Roboto,system-ui,-apple-system,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:var(--ac);text-decoration:none}
+a:hover{text-decoration:underline}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer;padding:0}
+.wrap{max-width:780px;margin:0 auto;padding:0 clamp(16px,4vw,24px)}
+.topbar{border-bottom:1px solid var(--divider);background:rgba(11,18,18,.92)}
+.topbar-in{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:62px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:700;font-size:18px;color:var(--fg);text-decoration:none}
+.brand:hover{text-decoration:none}
+.lang-sw{display:inline-flex;align-items:center;padding:3px;background:var(--card);border-radius:999px}
+.lang-btn{padding:5px 11px;border-radius:999px;font-size:12px;font-weight:700;color:var(--hint)}
+.lang-btn[aria-pressed=true]{background:var(--ac);color:var(--on-ac)}
+main{padding:28px 0 44px}
+h1{margin:0 0 8px;font-size:clamp(24px,3.5vw,32px);line-height:1.2}
+.lead{margin:0 0 20px;color:var(--hint);font-size:14px}
+.card{background:var(--card);border-radius:20px;padding:22px}
+.card h2{margin:18px 0 6px;font-size:15.5px;color:var(--ac)}
+.card h2:first-child{margin-top:0}
+.card p{margin:0 0 10px;opacity:.93}
+.foot{margin-top:18px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;font-size:13px;color:var(--hint)}
+</style>
+</head>
+<body>
+<header class="topbar">
+  <div class="wrap topbar-in">
+    <a class="brand" href="../">
+      <svg viewBox="26 26 56 56" width="30" height="30" aria-hidden="true">
+        <path fill="#2ec9bf" d="M32,38a6,6 0,1 0,12,0a6,6 0,1 0,-12,0ZM48,38a6,6 0,1 0,12,0a6,6 0,1 0,-12,0ZM64,38a6,6 0,1 0,12,0a6,6 0,1 0,-12,0ZM32,54a6,6 0,1 0,12,0a6,6 0,1 0,-12,0ZM48,54a6,6 0,1 0,12,0a6,6 0,1 0,-12,0ZM64,54a6,6 0,1 0,12,0a6,6 0,1 0,-12,0ZM32,70a6,6 0,1 0,12,0a6,6 0,1 0,-12,0ZM48,70a6,6 0,1 0,12,0a6,6 0,1 0,-12,0ZM64,70a6,6 0,1 0,12,0a6,6 0,1 0,-12,0Z"/>
+        <path fill="none" stroke="#f2faf9" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" d="M70,54L70,38L38,38L38,54L70,54L70,70"/>
+        <path fill="#c7e1df" d="M63.5,70a6.5,6.5 0,1 0,13,0a6.5,6.5 0,1 0,-13,0Z"/>
+      </svg>
+      <span>NineTap</span>
+    </a>
+    <div class="lang-sw" role="group" aria-label="Language">
+      <button class="lang-btn" id="btn-ru" type="button" aria-pressed="true">RU</button>
+      <button class="lang-btn" id="btn-en" type="button" aria-pressed="false">EN</button>
+    </div>
+  </div>
+</header>
+<main>
+  <div class="wrap">
+    <h1 id="p-title">Политика конфиденциальности NineTap</h1>
+    <p class="lead" id="p-lead">NineTap (com.samsovich.ninetap.g9). Разработчик: Samsovich. Контакт: ninetap.keyboard@outlook.com.</p>
+    <div class="card" id="p-card"></div>
+    <div class="foot">
+      <a href="../" id="p-back">Вернуться на главную страницу NineTap</a>
+      <a href="mailto:ninetap.keyboard@outlook.com">ninetap.keyboard@outlook.com</a>
+    </div>
+  </div>
+</main>
+<script>
+const DATA = {
+  "ru": {
+    "docTitle": "NineTap - Политика конфиденциальности",
+    "title": "Политика конфиденциальности NineTap",
+    "lead": "NineTap (com.samsovich.ninetap.g9). Разработчик: Samsovich. Контакт: ninetap.keyboard@outlook.com.",
+    "back": "Вернуться на главную страницу NineTap",
+    "sections": [
+      [
+        "Оператор и контакты",
+        "NineTap (com.samsovich.ninetap.g9). Разработчик: Samsovich. Поддержка и вопросы о данных: ninetap.keyboard@outlook.com."
+      ],
+      [
+        "Набор текста и локальные данные",
+        "Набор текста, подсказки, личный словарь, буфер обмена и ИИ-редактура выполняются на устройстве. NineTap не отправляет набранный текст, пароли, содержимое буфера или личного словаря на свой сервер. Настройки, личные слова и шаблоны хранятся во внутренней памяти приложения и могут быть удалены средствами NineTap или очисткой данных Android. Собственная резервная копия создаётся только по вашей команде и сохраняется в выбранный вами файл."
+      ],
+      [
+        "Голос и ИИ",
+        "Исправление текста работает локально через готовую службу Android AICore (Gemini Nano) либо загружаемую модель Qwen3 1.7B или QVikhr-3 1.7B внутри NineTap: текст правки не покидает телефон. При выборе локальной модели речи GigaAM звук обрабатывается полностью на устройстве без передачи в интернет. При выборе системной службы речи Android звук передаётся ей по её правилам."
+      ],
+      [
+        "Триал и NineTap Pro",
+        "Для проверки триала, статуса Pro, подписки и кода активации серверу NineTap передаются случайный номер установки, хешированная метка на основе Android ID и модель устройства. При покупке добавляются токен покупки и номер заказа Google Play, а также токен Play Integrity. Исходный Android ID, платёжные реквизиты и личные профили не собираются. Соединение использует HTTPS."
+      ],
+      [
+        "Загрузка словарей и технические отчёты",
+        "Дополнительные словари и локальные модели загружаются только по вашему запросу через Play Asset Delivery или HTTPS-инфраструктуру NineTap с проверкой SHA-256. Отчёты о сбоях выключены по умолчанию; при их включении отправляются только технические сведения и стек сбоя без текста, аудио и буфера."
+      ],
+      [
+        "Разрешения и удаление данных",
+        "Микрофон используется для диктовки, контакты и список приложений для локальных подсказок при включённой настройке, доступ к изображениям для добавления новых снимков в буфер без отправки на сервер. Для удаления серверной записи триала или Pro напишите на ninetap.keyboard@outlook.com с указанием номера установки из приложения."
+      ]
+    ]
+  },
+  "en": {
+    "docTitle": "NineTap - Privacy Policy",
+    "title": "NineTap Privacy Policy",
+    "lead": "NineTap (com.samsovich.ninetap.g9). Developer: Samsovich. Contact: ninetap.keyboard@outlook.com.",
+    "back": "Back to NineTap main page",
+    "sections": [
+      [
+        "Controller & Contact",
+        "NineTap (com.samsovich.ninetap.g9). Developer: Samsovich. Support and privacy inquiries: ninetap.keyboard@outlook.com."
+      ],
+      [
+        "Typing & Local Data",
+        "Typing, word suggestions, personal dictionary, clipboard history, and AI proofreading run on your device. NineTap never sends typed text, passwords, clipboard contents, or dictionary entries to its server. Settings, words, and pinned templates stay in app storage and can be wiped inside NineTap or via Android app settings. Backups are created only on your explicit action."
+      ],
+      [
+        "Voice & On-Device AI",
+        "Text proofreading runs locally via Android AICore (Gemini Nano) or downloadable Qwen3 1.7B / QVikhr-3 1.7B models inside NineTap: your draft never leaves the phone. With the local GigaAM speech model, audio is processed completely on device. When using Android system speech services, audio is handled by that system service under its own rules."
+      ],
+      [
+        "Trial & NineTap Pro",
+        "To verify the 7-day trial, Pro status, subscription, or activation code, NineTap sends a random install ID, a hashed device mark derived from Android ID, and device model over HTTPS. Google Play purchases also include the purchase token, order ID, and Play Integrity token. Raw Android ID, payment details, and personal profiles are never stored."
+      ],
+      [
+        "Dictionaries & Crash Reports",
+        "Extra dictionaries and local speech/AI models download only when requested via Play Asset Delivery or NineTap HTTPS infrastructure with SHA-256 verification. Crash reports are off by default; when enabled, only device version, technical UI state, and stack traces are sent, never typed text or audio."
+      ],
+      [
+        "Permissions & Data Deletion",
+        "Microphone is requested for dictation, optional contacts and app names for local suggestions, and optional image access for local clipboard capture without server uploads. To request deletion of server trial or Pro records, email ninetap.keyboard@outlook.com with your install ID shown in the app."
+      ]
+    ]
+  }
+};
+function setLang(l) {
+  const d = DATA[l];
+  document.documentElement.lang = l;
+  document.title = d.docTitle;
+  document.getElementById("btn-ru").setAttribute("aria-pressed", l === "ru" ? "true" : "false");
+  document.getElementById("btn-en").setAttribute("aria-pressed", l === "en" ? "true" : "false");
+  document.getElementById("p-title").textContent = d.title;
+  document.getElementById("p-lead").textContent = d.lead;
+  document.getElementById("p-back").textContent = d.back;
+  const card = document.getElementById("p-card");
+  card.innerHTML = "";
+  d.sections.forEach(([h, p]) => {
+    const hh = document.createElement("h2");
+    hh.textContent = h;
+    const pp = document.createElement("p");
+    pp.textContent = p;
+    card.appendChild(hh);
+    card.appendChild(pp);
+  });
+}
+document.getElementById("btn-ru").addEventListener("click", () => setLang("ru"));
+document.getElementById("btn-en").addEventListener("click", () => setLang("en"));
+setLang((navigator.languages||[navigator.language||""]).some(x=>/^(ru|uk|be|kk|uz|ky|tg|az|hy|ka)/i.test(String(x)))?"ru":"en");
+</script>
+</body>
+</html>
